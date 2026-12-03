@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InternationalCall.co</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 340px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #ffffff;
+        color: #111827;
+        padding: 14px;
+      }
+      .head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .brand img { width: 22px; height: 22px; border-radius: 6px; }
+      .tag {
+        font-size: 11px;
+        color: #2563EB;
+        background: #EFF6FF;
+        padding: 2px 7px;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+      label {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #374151;
+        margin-bottom: 4px;
+      }
+      .row { display: flex; gap: 6px; }
+      input {
+        flex: 1;
+        height: 36px;
+        padding: 0 10px;
+        border: 1px solid #D1D5DB;
+        border-radius: 8px;
+        font-size: 13px;
+        outline: none;
+      }
+      input:focus { border-color: #2563EB; }
+      button {
+        height: 36px;
+        padding: 0 12px;
+        border: 0;
+        border-radius: 8px;
+        background: #2563EB;
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover { background: #1D4ED8; }
+      .divider {
+        height: 1px;
+        background: #E5E7EB;
+        margin: 12px 0;
+      }
+      #status {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #6B7280;
+      }
+      #results {
+        margin-top: 8px;
+        max-height: 220px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .card {
+        border: 1px solid #E5E7EB;
+        border-radius: 10px;
+        padding: 9px 10px;
+        background: #F9FAFB;
+      }
+      .card-title { font-size: 13px; font-weight: 600; color: #111827; }
+      .card-sub { font-size: 11px; color: #4B5563; margin-top: 2px; }
+      .card-foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 6px;
+      }
+      .num { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 12px; font-weight: 600; }
+      .call-link {
+        font-size: 12px;
+        font-weight: 600;
+        color: #2563EB;
+        text-decoration: none;
+      }
+      .call-link:hover { text-decoration: underline; }
+      .foot {
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        color: #6B7280;
+      }
+      .foot a { color: #2563EB; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <div class="head">
+      <div class="brand">
+        <img src="icons/icon-48.png" alt="" />
+        <span>InternationalCall.co</span>
+      </div>
+      <span class="tag">Browser Dialer</span>
+    </div>
+
+    <form id="dial-form">
+      <label for="number-input">Dial any international or US 1-800 number</label>
+      <div class="row">
+        <input id="number-input" type="tel" placeholder="+1 212 620 3418" autocomplete="off" />
+        <button type="submit">Call</button>
+      </div>
+    </form>
+
+    <div class="divider"></div>
+
+    <form id="search-form">
+      <label for="org-input">Find official overseas bank or agency line</label>
+      <div class="row">
+        <input id="org-input" type="search" placeholder="USCIS, HMRC, Chase, ATO..." autocomplete="off" />
+        <button type="submit">Find</button>
+      </div>
+    </form>
+
+    <div id="status">Tip: highlight any phone number on a page and right-click to call it.</div>
+    <div id="results"></div>
+
+    <div class="foot">
+      <a href="https://internationalcall.co/call/from-abroad?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noopener">Full directory</a>
+      <a href="https://internationalcall.co/pricing?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noopener">Live rates</a>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
