@@ -28,3 +28,12 @@ Built as a simple pay-as-you-go browser replacement after Skype Credit retired i
 ## License
 
 MIT License (see `LICENSE`). Operated by O-mega Enterprise, Inc., United States.
+
+## Free tools, guides & open data
+
+- **Interactive Toll-Free Lookup From Abroad (1-800, 0800, 1300)**: [Hugging Face Space](https://huggingface.co/spaces/internationalcall/toll-free-abroad-lookup)
+- **Live Agency Calling Hours Checker (IRS, USCIS, HMRC, DWP, CRA, ATO)**: [Hugging Face Space](https://huggingface.co/spaces/internationalcall/international-call-time-checker)
+- **Data-Only Travel eSIM Call Calculator**: [Hugging Face Space](https://huggingface.co/spaces/internationalcall/data-only-esim-call-calculator) | [Guide](https://internationalcall.co/call/make-calls-with-data-only-esim)
+- **Call a Landline Over Wi-Fi (no SIM card)**: [internationalcall.co/call/call-landline-over-wifi](https://internationalcall.co/call/call-landline-over-wifi)
+- **Free Public REST API & OpenAPI 3.1 (no auth, CORS enabled)**: [internationalcall.co/docs/api](https://internationalcall.co/docs/api)
+- **Embeddable Directory Widget for Publishers (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed)
